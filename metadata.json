@@ -1,0 +1,6 @@
+{
+  "name": "Live HTML Editor",
+  "description": "An online HTML editor with real-time preview, syntax highlighting, search/replace, and HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
